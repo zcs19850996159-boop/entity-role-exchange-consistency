@@ -1,0 +1,6 @@
+method,conflicts,denominator,failure_rate_percent,failure_rate_sd_percent,reduction_vs_plain_percent,run_type
+Single,857.7,979,87.61,1.93,,3 seeds
+Swap augmentation,121,979,12.36,,85.89,single-run diagnostic
+Hard swap,6.3,979,0.65,0.58,99.26,3 seeds
+SPO,47.7,979,4.87,2.43,94.44,3 seeds
+Full distill,4.3,979,0.44,0.12,99.49,3 seeds

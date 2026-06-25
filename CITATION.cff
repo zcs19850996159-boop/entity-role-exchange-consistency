@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated paper."
+title: "Entity-Role Exchange Consistency for Reliable Biomedical Knowledge Extraction"
+type: software
+date-released: 2026-06-25
+authors:
+  - name: "Authors omitted during review"
+repository-code: "https://github.com/REPLACE_WITH_OWNER/entity-role-exchange-consistency"
+license: MIT

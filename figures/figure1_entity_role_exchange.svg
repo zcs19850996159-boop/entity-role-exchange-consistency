@@ -1,0 +1,127 @@
+<svg width="1448" height="1086" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <marker orient="auto-start-reverse" markerHeight="8" markerWidth="8" refY="5" refX="9" viewBox="0 0 10 10" id="arrowGreen">
+   <path id="svg_1" fill="#2F7A31" d="m0,0l10,5l-10,5l0,-10z"/>
+  </marker>
+  <marker orient="auto-start-reverse" markerHeight="8" markerWidth="8" refY="5" refX="9" viewBox="0 0 10 10" id="arrowPink">
+   <path id="svg_2" fill="#D43878" d="m0,0l10,5l-10,5l0,-10z"/>
+  </marker>
+  <marker orient="auto-start-reverse" markerHeight="8" markerWidth="8" refY="5" refX="9" viewBox="0 0 10 10" id="arrowBlack">
+   <path id="svg_3" fill="#2E2E2E" d="m0,0l10,5l-10,5l0,-10z"/>
+  </marker>
+  <marker orient="auto-start-reverse" markerHeight="8" markerWidth="8" refY="5" refX="9" viewBox="0 0 10 10" id="arrowGray">
+   <path id="svg_4" fill="#777777" d="m0,0l10,5l-10,5l0,-10z"/>
+  </marker>
+ </defs>
+ <g>
+  <title>Layer 1</title>
+  <path stroke="#777777" id="svg_125" d="m33.19151,101.45355c0,-15.32227 14.64455,-28.19806 32.07158,-28.19806l1314.93382,0c17.427,0 32.07153,12.87579 32.07153,28.19806l0,388.60388c0,15.32227 -14.64453,28.198 -32.07153,28.198l-1314.93382,0c-17.42702,0 -32.07158,-12.87573 -32.07158,-28.198l0,-388.60388z" opacity="undefined" stroke-dasharray="7 7" stroke-width="2.2" fill="none"/>
+  <text id="svg_8" font-style="italic" text-anchor="start" font-weight="normal" fill="#000000" font-size="30" font-family="Times New Roman, Georgia, serif" y="167.69233" x="114.23077">x</text>
+  <text id="svg_9" font-style="italic" text-anchor="start" font-weight="normal" fill="#000000" font-size="30" font-family="Times New Roman, Georgia, serif" y="414.2308" x="99.69231">τ(x)</text>
+  <text id="svg_10" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="166.9231" x="185">However,</text>
+  <rect id="svg_13" stroke-width="1.5" stroke="#000000" fill="#99CFDC" height="50" width="62" y="132.9231" x="300"/>
+  <text id="svg_14" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="20" font-family="Times New Roman, Georgia, serif" y="164.9231" x="331">[E1]</text>
+  <rect id="svg_15" stroke-width="1.5" stroke="#000000" fill="#99CFDC" height="50" width="118" y="132.9231" x="362"/>
+  <text id="svg_16" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="164.9231" x="419.8763">Drug A</text>
+  <rect id="svg_17" stroke-width="1.5" stroke="#000000" fill="#99CFDC" height="50" width="62" y="132.9231" x="480"/>
+  <text id="svg_18" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="20" font-family="Times New Roman, Georgia, serif" y="164.9231" x="511">[/E1]</text>
+  <text id="svg_19" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="166.9231" x="565">, a potent CYP3A4 inhibitor,</text>
+  <text id="svg_20" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="228.04679" x="273.32529">may increase plasma levels of</text>
+  <rect id="svg_21" stroke-width="1.5" stroke="#000000" fill="#D98FB3" height="50" width="62" y="195.00001" x="589.99997"/>
+  <text id="svg_22" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="227.00001" x="620.99997">[E2]</text>
+  <rect id="svg_23" stroke-width="1.5" stroke="#000000" fill="#D98FB3" height="50" width="118" y="195.00001" x="651.99997"/>
+  <text id="svg_24" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="227.00001" x="710.99997">Drug B</text>
+  <rect id="svg_25" stroke-width="1.5" stroke="#000000" fill="#D98FB3" height="50" width="62" y="195.00001" x="769.99997"/>
+  <text id="svg_26" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="227.00001" x="800.99997">[/E2]</text>
+  <text id="svg_27" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="23" font-family="Times New Roman, Georgia, serif" y="230.00001" x="845.7692">.</text>
+  <rect id="svg_30" stroke-width="2" stroke="#2E2E2E" fill="#c4c4c4" ry="25" rx="25" height="50" width="220" y="289.84619" x="342"/>
+  <text id="svg_31" text-anchor="middle" font-weight="normal" fill="#000000" font-size="22" font-family="Arial, Helvetica, sans-serif" y="320.84619" x="452">markers exchanged</text>
+  <line stroke="#000000" id="svg_32" stroke-linecap="round" marker-end="url(#arrowGray)" stroke-dasharray="6 7" stroke-width="2" y2="251.15387" x2="452" y1="283.46157" x1="452"/>
+  <line id="svg_33" stroke-linecap="round" marker-end="url(#arrowGray)" stroke-dasharray="6 7" stroke-width="2" stroke="#777777" y2="369.84619" x2="452" y1="339.84619" x1="452"/>
+  <rect id="svg_34" stroke-width="2" stroke="#2E2E2E" fill="#c4c4c4" ry="20" rx="20" height="118" width="300" y="120.9231" x="1085.53848"/>
+  <text id="svg_35" text-anchor="start" font-weight="bold" fill="#2F7A31" font-size="22" font-family="Arial, Helvetica, sans-serif" y="162.9231" x="1120.53848">relation</text>
+  <text id="svg_36" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Arial, Helvetica, sans-serif" y="162.9231" x="1215.31181">DDI-mechanism</text>
+  <text id="svg_37" text-anchor="start" font-weight="bold" fill="#D43878" font-size="22" font-family="Arial, Helvetica, sans-serif" y="202.9231" x="1120.53848">direction</text>
+  <text id="svg_38" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="20" font-family="Arial, Helvetica, sans-serif" y="202.9231" x="1235.53848">E1 → E2</text>
+  <line id="svg_39" stroke-linecap="round" marker-end="url(#arrowGreen)" stroke-width="2.3" stroke="#2F7A31" y2="179.9231" x2="1019.99998" y1="179.9231" x1="907.99998"/>
+  <rect id="svg_40" stroke-width="2" stroke="#000000" fill="#c4c4c4" ry="20" rx="20" height="118" width="300" y="348.30771" x="1085.95324"/>
+  <text id="svg_41" text-anchor="start" font-weight="bold" fill="#2F7A31" font-size="22" font-family="Arial, Helvetica, sans-serif" y="390.30771" x="1122.07694">relation</text>
+  <text id="svg_42" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Arial, Helvetica, sans-serif" y="390.30771" x="1219.09768">DDI-mechanism</text>
+  <text id="svg_43" text-anchor="start" font-weight="bold" fill="#D43878" font-size="19" font-family="Arial, Helvetica, sans-serif" y="430.30771" x="1122.07694">direction</text>
+  <text id="svg_44" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="17" font-family="Arial, Helvetica, sans-serif" y="430.30771" x="1237.07694">E2 → E1</text>
+  <line id="svg_45" stroke-linecap="round" marker-end="url(#arrowPink)" stroke-width="2.3" stroke="#D43878" y2="408.30771" x2="1019.99998" y1="408.30771" x1="907.99998"/>
+  <text id="svg_46" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="414.2308" x="185">However,</text>
+  <rect id="svg_47" stroke-width="1.5" stroke="#000000" fill="#D98FB3" height="50" width="62" y="381.2308" x="300"/>
+  <text id="svg_48" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="20" font-family="Times New Roman, Georgia, serif" y="413.2308" x="331">[E2]</text>
+  <rect id="svg_49" stroke-width="1.5" stroke="#000000" fill="#D98FB3" height="50" width="118" y="381.2308" x="362"/>
+  <text id="svg_50" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="414.3545" x="421">Drug A</text>
+  <rect id="svg_51" stroke-width="1.5" stroke="#000000" fill="#D98FB3" height="50" width="62" y="381.2308" x="481.53846"/>
+  <text id="svg_52" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="20" font-family="Times New Roman, Georgia, serif" y="413.2308" x="511">[/E2]</text>
+  <text id="svg_53" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="414.2308" x="565">, a potent CYP3A4 inhibitor,</text>
+  <text id="svg_54" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="482.1071" x="276.40222">may increase plasma levels of</text>
+  <rect id="svg_55" stroke-width="1.5" stroke="#000000" fill="#99CFDC" height="50" width="62" y="447.69234" x="591.53844"/>
+  <text id="svg_56" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="479.69234" x="622.53844">[E1]</text>
+  <rect id="svg_57" stroke-width="1.5" stroke="#000000" fill="#99CFDC" height="50" width="118" y="447.69234" x="653.53844"/>
+  <text id="svg_58" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="479.69234" x="710.97594">Drug B</text>
+  <rect id="svg_59" stroke-width="1.5" stroke="#000000" fill="#99CFDC" height="50" width="62" y="447.69234" x="771.53844"/>
+  <text id="svg_60" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Times New Roman, Georgia, serif" y="479.69234" x="802.53844">[/E1]</text>
+  <text id="svg_61" text-anchor="start" font-weight="normal" fill="#2E2E2E" font-size="23" font-family="Times New Roman, Georgia, serif" y="481.69234" x="847.30766">.</text>
+  <text id="svg_62" text-anchor="start" font-weight="bold" fill="#2E2E2E" font-size="27" font-family="Times New Roman, Georgia, serif" y="612" x="88">Transformation law</text>
+  <text id="svg_63" text-anchor="start" font-weight="bold" fill="#2E2E2E" font-size="27" font-family="Times New Roman, Georgia, serif" y="612" x="493.7506">Training</text>
+  <path stroke="#000000" id="svg_64" d="m78.4375,664.875c0,-10.86755 5.99183,-20 13.1221,-20l360.85767,0c7.13022,0 13.12207,9.13245 13.12207,20l0,82c0,10.86755 -5.99185,20 -13.12207,20l-360.85767,0c-7.13027,0 -13.1221,-9.13245 -13.1221,-20l0,-82z" opacity="undefined" stroke-width="2" fill="#c4c4c4"/>
+  <text id="svg_65" text-anchor="start" font-weight="bold" fill="#2f7a31" font-size="19" font-family="Arial, Helvetica, sans-serif" y="685.75259" x="102.52592">relation invariant</text>
+  <text id="svg_66" text-anchor="start" font-weight="normal" fill="#000000" font-size="17" font-family="Arial, Helvetica, sans-serif" y="685.75259" x="344.11768">DDI → DDI</text>
+  <text id="svg_67" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="31" font-family="Times New Roman, Georgia, serif" y="735" x="281.73258">
+   <tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="20" font-style="normal">rel</tspan><tspan>(τ(x)) = </tspan><tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="20" font-style="normal">rel</tspan><tspan>(x)</tspan>
+  </text>
+  <rect stroke="#000000" id="svg_68" stroke-width="2" fill="#c4c4c4" ry="20" rx="20" height="122" width="383.09927" y="790" x="80"/>
+  <text id="svg_69" text-anchor="start" font-weight="bold" fill="#d43878" font-size="19" font-family="Arial, Helvetica, sans-serif" y="826.62889" x="96.9074">direction equivariant</text>
+  <text id="svg_70" text-anchor="start" font-weight="normal" fill="#000000" font-size="15" font-family="Arial, Helvetica, sans-serif" y="825.50518" x="296.68263">π(E1 → E2) = E2 → E1</text>
+  <text id="svg_71" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="28" font-family="Times New Roman, Georgia, serif" y="876.1237" x="283.97999">
+   <tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="18" font-style="normal">dir</tspan><tspan>(τ(x)) = π(</tspan><tspan font-style="italic">y</tspan><tspan baseline-shift="sub" font-size="18" font-style="normal">dir</tspan><tspan>(x))</tspan>
+  </text>
+  <path id="svg_72" d="m490.32294,675.38538c0,-9.78082 8.21918,-18 18,-18l69,0c9.78082,0 18,8.21918 18,18l0,30c0,9.78082 -8.21918,18 -18,18l-69,0c-9.78082,0 -18,-8.21918 -18,-18l0,-30z" opacity="undefined" stroke-width="1.6" stroke="#000000" fill="#83a370"/>
+  <text style="cursor: move;" id="svg_73" font-style="italic" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="28" font-family="Times New Roman, Georgia, serif" y="697.38537" x="544.36136">x</text>
+  <rect id="svg_74" stroke-width="1.8" stroke="#000000" fill="#C7B9E6" ry="20" rx="20" height="90" width="170" y="643.74996" x="679.37545"/>
+  <text id="svg_75" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Arial, Helvetica, sans-serif" y="684.50255" x="854.02563">
+   <tspan id="svg_76" dy="0" x="767.50044">shared</tspan>
+   <tspan id="svg_77" dy="22" x="767.50044">encoder f<tspan baseline-shift="sub" font-size="14">θ</tspan></tspan>
+  </text>
+  <rect id="svg_78" stroke-width="1.8" stroke="#000000" fill="#AED5DD" ry="18" rx="18" height="66" width="150" y="650.93747" x="942.81283"/>
+  <text id="svg_79" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="691.93747" x="1016.25034"><tspan font-style="italic">p</tspan><tspan baseline-shift="sub" font-size="16">θ</tspan><tspan>(x)</tspan></text>
+  <line stroke="#2E2E2E" id="svg_80" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="690.38537" x2="667.54222" y1="690.38537" x1="604.79753"/>
+  <line stroke="#2E2E2E" id="svg_81" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="688.62496" x2="936.25034" y1="688.62496" x1="865.00041"/>
+  <rect id="svg_82" stroke-width="1.6" stroke="#000000" fill="#83a370" ry="18" rx="18" height="66" width="105" y="809.38537" x="493.39982"/>
+  <text id="svg_83" font-style="italic" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="28" font-family="Times New Roman, Georgia, serif" y="849.38537" x="544.36136">τ(x)</text>
+  <rect id="svg_84" stroke-width="1.8" stroke="#000000" fill="#C7B9E6" ry="20" rx="20" height="90" width="170" y="792.62496" x="680.93794"/>
+  <text id="svg_85" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Arial, Helvetica, sans-serif" y="833.37756" x="856.71183">
+   <tspan id="svg_86" dy="0" x="770.18664">shared</tspan>
+   <tspan id="svg_87" dy="22" x="770.18664">encoder f<tspan baseline-shift="sub" font-size="14">θ</tspan></tspan>
+  </text>
+  <rect id="svg_88" stroke-width="1.8" stroke="#000000" fill="#AED5DD" ry="18" rx="18" height="66" width="150" y="802.93747" x="941.25034"/>
+  <text id="svg_89" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="25" font-family="Times New Roman, Georgia, serif" y="843.93747" x="1016.25034"><tspan font-style="italic">p</tspan><tspan baseline-shift="sub" font-size="16">θ</tspan><tspan>(τ(x))</tspan></text>
+  <line stroke="#2E2E2E" id="svg_90" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="840.04673" x2="668.64056" y1="840.04673" x1="609.67059"/>
+  <line stroke="#2E2E2E" id="svg_91" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="840.62496" x2="937.81282" y1="840.62496" x1="865.00041"/>
+  <line stroke="#777777" id="svg_92" stroke-linecap="round" stroke-dasharray="6 8" stroke-width="1.8" y2="791.62496" x2="770.62543" y1="733.18746" x1="770.62543"/>
+  <text id="svg_93" text-anchor="start" font-weight="normal" fill="#000000" font-size="20" font-family="Arial, Helvetica, sans-serif" y="765.18746" x="776.00047">same weights</text>
+  <rect id="svg_94" stroke-width="1.8" stroke="#2E2E2E" fill="#c4c4c4" ry="18" rx="18" height="110" width="110" y="704.11053" x="1138.65417"/>
+  <text stroke="null" id="svg_95" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="22" font-family="Arial, Helvetica, sans-serif" y="754.66654" x="1265.76171">
+   <tspan stroke="null" id="svg_96" dy="0" x="1194.49165">align</tspan>
+   <tspan stroke="null" id="svg_97" dy="22" x="1194.49165">by π</tspan>
+  </text>
+  <polyline stroke="#2E2E2E" id="svg_98" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" fill="#2E2E2E" points="1099.0626220703125,688.6249426603317 1130.9376220703125,742.3124426603317 "/>
+  <polyline stroke="#2E2E2E" transform="rotate(-1.00801 1114.92 824.328)" id="svg_99" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" fill="#2E2E2E" points="1097.417972445488,853.1546630859375 1132.417972445488,795.500732421875 "/>
+  <rect id="svg_100" stroke-width="1.8" stroke="#2E2E2E" fill="#d98fb3" ry="16" rx="16" height="82" width="110" y="707.93788" x="1293.43744"/>
+  <text id="svg_101" text-anchor="middle" font-weight="normal" fill="#2E2E2E" font-size="30" font-family="Times New Roman, Georgia, serif" y="757.93789" x="1348.43745"><tspan font-style="italic">ℒ</tspan><tspan baseline-shift="sub" font-size="18" font-style="normal">rex</tspan></text>
+  <text id="svg_106" text-anchor="middle" font-weight="normal" fill="#000000" font-size="20" font-family="Arial, Helvetica, sans-serif" y="913.46147" x="1015.3847">one view · one encoder pass · no test-time ensemble</text>
+  <line stroke="#2E2E2E" id="svg_132" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="690.38537" x2="667.54222" y1="690.38537" x1="604.79753"/>
+  <line stroke="#2E2E2E" id="svg_133" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="690.38537" x2="667.54222" y1="690.38537" x1="604.79753"/>
+  <line stroke="#2E2E2E" id="svg_134" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="690.38537" x2="667.54222" y1="690.38537" x1="604.79753"/>
+  <line stroke="#2E2E2E" id="svg_135" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="840.62496" x2="937.81282" y1="840.62496" x1="865.00041"/>
+  <line stroke="#2E2E2E" id="svg_136" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="840.62496" x2="937.81282" y1="840.62496" x1="865.00041"/>
+  <line stroke="#2E2E2E" id="svg_137" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="840.62496" x2="937.81282" y1="840.62496" x1="865.00041"/>
+  <line stroke="#2E2E2E" id="svg_138" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="840.62496" x2="937.81282" y1="840.62496" x1="865.00041"/>
+  <line stroke="#2E2E2E" id="svg_139" stroke-linecap="round" marker-end="url(#arrowBlack)" stroke-width="2" y2="753.12517" x2="1287.81198" y1="753.12517" x1="1254.062"/>
+  <path stroke="#777777" id="svg_140" d="m36.3165,570.20245c0,-15.32227 14.64455,-28.19806 32.07157,-28.19806l1314.93383,0c17.427,0 32.07153,12.87579 32.07153,28.19806l0,388.60388c0,15.32227 -14.64453,28.198 -32.07153,28.198l-1314.93383,0c-17.42702,0 -32.07157,-12.87573 -32.07157,-28.198l0,-388.60388z" opacity="undefined" stroke-dasharray="7 7" stroke-width="2.2" fill="none"/>
+ </g>
+</svg>

@@ -1,0 +1,22 @@
+panel,method,value,sd,unit
+b_f1w,Single,94.5542,0.5433,percent
+b_swap_plus,Single,12.3936,1.9282,percent
+c_conflict_failure,Single,87.6100,1.9300,percent
+b_f1w,Hard swap,95.0464,0.3599,percent
+b_swap_plus,Hard swap,99.3531,0.5808,percent
+c_conflict_failure,Hard swap,0.6500,0.5800,percent
+b_f1w,SPO,94.6363,0.3246,percent
+b_swap_plus,SPO,95.1311,2.4308,percent
+c_conflict_failure,SPO,4.8700,2.4300,percent
+b_f1w,Full distill,95.0514,0.1454,percent
+b_swap_plus,Full distill,99.5574,0.1179,percent
+c_conflict_failure,Full distill,0.4400,0.1200,percent
+d_parameters,Single,109.4,,million
+d_throughput,Single,418.5,,examples_per_second
+d_peak_memory,Single,692,,MB
+d_parameters,Teacher,328.8,,million
+d_throughput,Teacher,141.0,,examples_per_second
+d_peak_memory,Teacher,1398,,MB
+d_parameters,SPO,109.4,,million
+d_throughput,SPO,422.6,,examples_per_second
+d_peak_memory,SPO,692,,MB

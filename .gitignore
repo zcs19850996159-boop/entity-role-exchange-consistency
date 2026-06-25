@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local manuscript/private files
+paper/
+private/
+scratch/
+work/
+
+# Credentials and large model artifacts
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Generated local runtime folders
+.mplconfig/
+
+# Large print-export files can be regenerated locally
+*.tif
+*.tiff
