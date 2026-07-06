@@ -16,6 +16,21 @@ private/
 scratch/
 work/
 
+# Licensed datasets should be obtained from official sources.
+data/ddi/
+data/drugprot/
+data/chemprot/
+data/aimed/
+!data/examples/
+!data/examples/**
+
+# Training and analysis outputs
+runs/
+analysis/
+wandb/
+logs/
+*.jsonl
+
 # Credentials and large model artifacts
 *.pem
 *.key
@@ -26,6 +41,8 @@ id_ed25519*
 *.pth
 *.bin
 *.safetensors
+askpass*.cmd
+known_hosts*
 
 # Generated local runtime folders
 .mplconfig/
